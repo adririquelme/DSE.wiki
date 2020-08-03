@@ -1,6 +1,6 @@
 Welcome to the DSE wiki!
 
-1. The GUI
+[1. The GUI](a)
 
 [2. Load a 3D point cloud](https://github.com/adririquelme/DSE/wiki/Load-the-3D-point-cloud)
 
