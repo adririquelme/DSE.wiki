@@ -4,9 +4,9 @@ On the top you can find a simple toolbar, whith this options:
 * File:
  > Clean: delete all loaded data and reset the buttons to the original state.
 
- > Load XYZ.txt: opens a dialog to load a file. It must be an ASCII file, where the points appear in files and the three first columns have the coordinates X, Y and Z. The rest of the columns are not used in this approach.
+ > Load XYZ.txt: opens a dialog to load a file. It must be an ASCII file, where the points appear in files and the three first columns have the coordinates X, Y and Z. The rest of the columns are not used in this approach. You can find an example [here](https://personal.ua.es/es/ariquelme/documentos/publicacion-metodo-lidar/cube.txt).
 
- > Load database.m: loads a previous calculation state of DSE.
+ > Load database.m: loads a previous calculation state of DSE. Note that the database should have been generated using the the same DSE version that you are currently using.
 
  > Save database.m: saves the current calculation state to a file.
 
