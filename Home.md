@@ -1,1 +1,11 @@
 Welcome to the DSE wiki!
+
+1. The GUI
+2. Load a 3DPC
+3. Calculate the normals
+4. Density of the normals poles
+5. Extract the principal poles (DS)
+6. Assing DS to the points
+7. Clusterize the points
+8. Edit the points
+9. Export the data
