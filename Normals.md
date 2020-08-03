@@ -1,0 +1,1 @@
+Info about the calculation of the normals
