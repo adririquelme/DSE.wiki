@@ -1,4 +1,6 @@
-Welcome to the DSE wiki!
+Welcome to the DSE wiki! (UNDER CONSTRUCTION)
+
+DSE (Discontinuity Set Extractor) is a software for the analysis of discontinuity sets of rock masses (for slopes, mining, etc) using 3D point clouds. In this Wiki you will find info about how to use this software.
 
 [1. The GUI](https://github.com/adririquelme/DSE/wiki/The-GUI)
 
